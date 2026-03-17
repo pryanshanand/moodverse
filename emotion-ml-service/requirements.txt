@@ -1,0 +1,29 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+flask==3.0.3
+flask-cors==4.0.1
+gunicorn==22.0.0          # production WSGI server
+
+# ── Computer Vision (Face Emotion) ────────────────────────────────────────────
+fer==22.5.1               # Facial Expression Recognition (wraps Mini-XCEPTION CNN)
+opencv-python-headless==4.9.0.80
+tensorflow==2.16.1        # required by FER's underlying model
+mtcnn==0.1.1              # accurate face detection backbone for FER
+
+# ── Audio Processing (Voice Emotion) ──────────────────────────────────────────
+librosa==0.10.2
+soundfile==0.12.1
+audioread==3.0.1
+scipy==1.13.1
+
+# ── NLP (Text Emotion) ────────────────────────────────────────────────────────
+transformers==4.41.2      # j-hartmann/emotion-english-distilroberta-base
+torch==2.3.0              # transformers backend (CPU-only ok for inference)
+vaderSentiment==3.3.2     # fast VADER fallback
+
+# ── Machine Learning (Voice Classifier) ───────────────────────────────────────
+scikit-learn==1.5.0
+numpy==1.26.4
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+requests==2.32.3
